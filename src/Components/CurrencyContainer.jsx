@@ -1,5 +1,6 @@
 import React, { useContext } from "react";
 import DropDowns from "./DropDowns";
+import { IoSwapHorizontalSharp } from "react-icons/io5";
 import { CurrencyContext } from "../ContextApi/CurrencyContext";
 const CurrencyContainer = () => {
   const {
@@ -24,7 +25,27 @@ const CurrencyContainer = () => {
         currency={fromCurrency}
         setCurrency={setFromCurrency}
       />
-
+      <div className="flex justify-center my-4">
+        <button
+          onClick={() => {
+            setFromCurrency(toCurrency);
+            setToCurrency(fromCurrency);
+          }}
+          className="
+      flex items-center justify-center
+      w-12 h-12
+      cursor-pointer
+      rounded-full
+      bg-indigo-100 text-indigo-600
+      hover:bg-indigo-600 hover:text-white
+      transition-all duration-300
+      hover:rotate-180
+      shadow-md
+    "
+        >
+          <IoSwapHorizontalSharp size={24} />
+        </button>
+      </div>
       <DropDowns title="To" currency={toCurrency} setCurrency={setToCurrency} />
 
       <div>

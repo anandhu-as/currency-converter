@@ -10,7 +10,7 @@ const DropDowns = ({ title, currency, setCurrency }) => {
         htmlFor={title}
         className="block text-sm font-medium text-gray-700"
       >
-        {title}
+        {title}:
       </label>
       <select
         id={title}
